@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing – NPN Technologies</title>
+
+<style>
+    body { margin: 0; background: #0d0d15; color: white; font-family: Arial; }
+    header { background: #1a1a27; padding: 20px 50px; display: flex; justify-content: space-between; }
+    header h2 { color: #b47bff; margin: 0; }
+    nav a { color: white; margin-left: 25px; text-decoration: none; }
+    nav a:hover { color: #b47bff; }
+
+    .hero { text-align: center; padding: 50px 20px; }
+    .hero h1 { color: #c08cff; font-size: 40px; }
+
+    .pricing-grid {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        padding: 40px;
+    }
+
+    .plan {
+        background: #1a1a27;
+        width: 300px;
+        padding: 20px;
+        border-radius: 12px;
+        border: 1px solid #2b2b40;
+        text-align: center;
+    }
+
+    .plan h3 { color: #b47bff; font-size: 24px; }
+    .plan p { color: #ccc; }
+    .price { font-size: 28px; margin: 15px 0; color: #e1c9ff; }
+
+    .btn {
+        padding: 12px 25px;
+        background: #b47bff;
+        color: black;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>NPN Technologies</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="download.html">Download</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Choose Your Plan</h1>
+    <p>Flexible pricing for businesses of all sizes.</p>
+</section>
+
+<div class="pricing-grid">
+    <div class="plan">
+        <h3>Starter</h3>
+        <div class="price">₹999 / month</div>
+        <p>✓ HRMS Dashboard<br>✓ Employee Management<br>✓ Attendance System<br>✓ Leave Module</p>
+        <a class="btn" href="contact.html">Get Started</a>
+    </div>
+
+    <div class="plan">
+        <h3>Professional</h3>
+        <div class="price">₹1,999 / month</div>
+        <p>Everything in Starter +<br>✓ Payroll Module<br>✓ Salary Slips<br>✓ Excel Export<br>✓ QR System</p>
+        <a class="btn" href="contact.html">Get Started</a>
+    </div>
+
+    <div class="plan">
+        <h3>Enterprise</h3>
+        <div class="price">₹4,999 / month</div>
+        <p>All Features +<br>✓ Custom Branding<br>✓ Multi-Branch HRMS<br>✓ On-site Support<br>✓ API Access</p>
+        <a class="btn" href="contact.html">Contact Sales</a>
+    </div>
+</div>
+
+</body>
+</html>
